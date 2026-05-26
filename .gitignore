@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# SCSS source maps
+*.css.map
+
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
